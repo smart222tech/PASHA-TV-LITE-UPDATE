@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-11-23",
   "channels": [
     {
       "id": "friday",
@@ -60,6 +60,12 @@
       "id": "russia-24-cinerama-user-20261118",
       "name": "Россия 24",
       "url": "https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8",
+      "group": "Россия"
+    },
+    {
+      "id": "first-channel-2-user-20261123",
+      "name": "Первый канал 2",
+      "url": "https://streaming.thestream.cyou/live/210.m3u8",
       "group": "Россия"
     }
   ]
