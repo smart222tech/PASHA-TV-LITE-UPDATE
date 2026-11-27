@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-28",
   "channels": [
     {
       "id": "friday",
@@ -67,6 +67,60 @@
       "name": "Первый канал 2",
       "url": "https://streaming.thestream.cyou/live/210.m3u8",
       "group": "Россия"
+    },
+    {
+      "id": "one-ard-hd-user-20261128",
+      "name": "ONE HD",
+      "url": "https://mcdn-one.ard.de/ardone/hls/master.m3u8",
+      "group": "Германия"
+    },
+    {
+      "id": "zdfneo-hd-user-20261128",
+      "name": "ZDFneo HD",
+      "url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8",
+      "group": "Германия"
+    },
+    {
+      "id": "phoenix-hd-user-20261128",
+      "name": "Phoenix HD",
+      "url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8",
+      "group": "Германия"
+    },
+    {
+      "id": "tagesschau-br24-user-20261128",
+      "name": "BR24 / tagesschau",
+      "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+      "group": "Германия"
+    },
+    {
+      "id": "welt-hd-user-20261128",
+      "name": "WELT HD",
+      "url": "https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8",
+      "group": "Германия"
+    },
+    {
+      "id": "welt-der-wunder-user-20261128",
+      "name": "Welt der Wunder",
+      "url": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8",
+      "group": "Германия"
+    },
+    {
+      "id": "360-ru-user-20261128",
+      "name": "360 RU",
+      "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
+      "group": "Россия"
+    },
+    {
+      "id": "arte-reserve-user-20261128",
+      "name": "ARTE (резерв)",
+      "url": "https://arteliveext.akamaized.net/hls/live/2030993/artelive_de/index.m3u8",
+      "group": "Германия"
+    },
+    {
+      "id": "dw-english-user-20261128",
+      "name": "Deutsche Welle English",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+      "group": "Германия"
     }
   ]
 }
