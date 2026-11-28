@@ -121,6 +121,12 @@
       "name": "Deutsche Welle English",
       "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
       "group": "Германия"
+    },
+    {
+      "id": "zdf-hd-user-20261128",
+      "name": "ZDF HD",
+      "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+      "group": "Германия"
     }
   ]
 }
