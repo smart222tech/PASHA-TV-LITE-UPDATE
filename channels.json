@@ -127,6 +127,18 @@
       "name": "ZDF HD",
       "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
       "group": "Германия"
+    },
+    {
+      "id": "tv-rain-1",
+      "name": "Дождь 1",
+      "url": "https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8",
+      "group": "Новости"
+    },
+    {
+      "id": "tv-rain-2",
+      "name": "Дождь 2",
+      "url": "https://wl.tvrain.tv/transcode/ngrp:ses_all/chunklist_b6692000.m3u8",
+      "group": "Новости"
     }
   ]
 }
