@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2027-01-01",
   "channels": [
     {
       "id": "friday",
@@ -16,13 +16,13 @@
     },
     {
       "id": "domashniy-2",
-      "name": "Домашний 2",
+      "name": "Домашний",
       "url": "https://streaming.skynetconnect.co.za/live/17-req_offset_28000000-req_window_0-3k_v5.m3u8",
       "group": "Россия"
     },
     {
       "id": "domashniy-3",
-      "name": "Домашний 3",
+      "name": "Домашний",
       "url": "https://nlv3.sysnet.top/video/nU8fpJDjIhyji0dOEtzhBg/10/playlist.m3u8",
       "group": "Россия"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "first-channel-2-user-20261123",
-      "name": "Первый канал 2",
+      "name": "Первый канал",
       "url": "https://streaming.thestream.cyou/live/210.m3u8",
       "group": "Россия"
     },
