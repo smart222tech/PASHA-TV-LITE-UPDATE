@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2027-01-02",
   "channels": [
     {
       "id": "friday",
@@ -16,13 +16,13 @@
     },
     {
       "id": "domashniy-2",
-      "name": "Домашний 2",
+      "name": "Домашний",
       "url": "https://streaming.skynetconnect.co.za/live/17-req_offset_28000000-req_window_0-3k_v5.m3u8",
       "group": "Россия"
     },
     {
       "id": "domashniy-3",
-      "name": "Домашний 3",
+      "name": "Домашний",
       "url": "https://nlv3.sysnet.top/video/nU8fpJDjIhyji0dOEtzhBg/10/playlist.m3u8",
       "group": "Россия"
     },
@@ -41,8 +41,11 @@
     {
       "id": "ntv-user-20261117",
       "name": "НТВ",
-      "url": "https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8",
-      "group": "Россия"
+      "url": "https://cdn.ntv.ru/ntv-spb/index.m3u8",
+      "group": "Россия",
+      "backupUrls": [
+        "https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8"
+      ]
     },
     {
       "id": "ntv-mir-user-20261117",
@@ -53,8 +56,12 @@
     {
       "id": "russia-24-user-20261117",
       "name": "Россия 24",
-      "url": "http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8",
-      "group": "Россия"
+      "url": "https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8",
+      "group": "Россия",
+      "backupUrls": [
+        "https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8",
+        "http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8"
+      ]
     },
     {
       "id": "russia-24-cinerama-user-20261118",
@@ -64,7 +71,7 @@
     },
     {
       "id": "first-channel-2-user-20261123",
-      "name": "Первый канал 2",
+      "name": "Первый канал",
       "url": "https://streaming.thestream.cyou/live/210.m3u8",
       "group": "Россия"
     },
@@ -139,6 +146,33 @@
       "name": "Дождь 2",
       "url": "https://wl.tvrain.tv/transcode/ngrp:ses_all/chunklist_b6692000.m3u8",
       "group": "Новости"
+    },
+    {
+      "id": "russia1",
+      "name": "Россия 1",
+      "url": "https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
+      "group": "Россия",
+      "backupUrls": [
+        "https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8"
+      ]
+    },
+    {
+      "id": "tvc",
+      "name": "ТВЦ — ТВ Центр",
+      "url": "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8",
+      "group": "Россия"
+    },
+    {
+      "id": "bbc-top-gear-de",
+      "name": "BBC Top Gear (DE)",
+      "url": "https://amg00793-amg00793c44-rakuten-de-5538.playouts.now.amagi.tv/playlist.m3u8",
+      "group": "Автомобильные"
+    },
+    {
+      "id": "automotion",
+      "name": "Automotion",
+      "url": "https://streams2.sofast.tv/sofastplayout/0c3229e2-6ca5-4714-859e-c0ac6b9aa58a_0_HLS/master.m3u8",
+      "group": "Автомобильные"
     }
   ]
 }
